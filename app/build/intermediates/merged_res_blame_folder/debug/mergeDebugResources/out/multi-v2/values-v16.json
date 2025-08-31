@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "id.co.deval.torajapattern.app-mergeDebugResources-55:/values-v16/values-v16.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\alias\\.gradle\\caches\\8.9\\transforms\\8b2766d51051266debc5d01e6daf15a4\\transformed\\appcompat-1.7.1\\res\\values-v16\\values-v16.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "5",
+                        "endColumns": "12",
+                        "endOffsets": "223"
+                    }
+                }
+            ]
+        }
+    ]
+}

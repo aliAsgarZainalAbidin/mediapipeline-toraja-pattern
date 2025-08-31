@@ -1,0 +1,230 @@
+[
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/xml_file_paths.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/xml/file_paths.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/drawable_hand_swipe_right.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/drawable/hand_swipe_right.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/drawable_bg_left_rounded_menu.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/drawable/bg_left_rounded_menu.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/font_merriweather.ttf.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/font/merriweather.ttf"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/layout_item_rv_first_menu.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/layout/item_rv_first_menu.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/drawable_camera.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/drawable/camera.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/raw_label.json.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/raw/label.json"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/color_bg_nav_item.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/color/bg_nav_item.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/layout_fragment_description.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/layout/fragment_description.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/layout_info_bottom_sheet.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/layout/info_bottom_sheet.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/drawable_ic_baseline_add_24.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/drawable/ic_baseline_add_24.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/drawable_bg_arrow_back.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/drawable/bg_arrow_back.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/anim_layout_animation.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/anim/layout_animation.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/layout_fragment_home.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/layout_fragment_result.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/layout/fragment_result.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/anim_fade_anim.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/anim/fade_anim.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/navigation_nav_graph.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/transition_title_transition_patedong.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/transition/title_transition_patedong.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/drawable_ic_baseline_photo_library_24.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/drawable/ic_baseline_photo_library_24.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/drawable_hand_swipe_left.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/drawable/hand_swipe_left.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/drawable_ic_minus.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/drawable/ic_minus.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/drawable_images.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/drawable/images.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/drawable_icn_chevron_up.png.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/drawable/icn_chevron_up.png"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/transition_menu_transition.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/transition/menu_transition.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/drawable_arrow_left.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/drawable/arrow_left.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/layout_fragment_splash.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/layout/fragment_splash.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/drawable_ic_baseline_photo_camera_24.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/drawable/ic_baseline_photo_camera_24.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/font_playfair.ttf.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/font/playfair.ttf"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/layout_activity_main.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/layout/activity_main.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/drawable_bg_right_rounded_menu.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/drawable/bg_right_rounded_menu.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/drawable_logo.jpg.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/drawable/logo.jpg"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/drawable_bg.png.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/drawable/bg.png"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/drawable_bg_top_rounded.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/drawable/bg_top_rounded.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/color_selector_ic.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/color/selector_ic.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/xml_fragment_result_scene.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/xml/fragment_result_scene.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/drawable_media_pipe_banner.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/drawable/media_pipe_banner.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/layout_item_rv_image.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/layout/item_rv_image.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/drawable_ic_launcher_background.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "id.co.deval.torajapattern.app-debug-57:/drawable_ic_plus.xml.flat",
+        "source": "id.co.deval.torajapattern.app-main-59:/drawable/ic_plus.xml"
+    }
+]

@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class id.co.deval.torajapattern.MainViewModel
